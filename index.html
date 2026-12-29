@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#151515">
+<meta name="description" content="block OS — シンプルさと使いやすさを目指して開発しているOSプロジェクト。">
+<title>block OS — 使いやすさを、もっと自由に。</title>
+<style>
+:root{--bg:#111;--surface:#1b1b1b;--text:#f5f5f5;--muted:#aaa;--red:#c94b3c;--line:#303030}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+header{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;top:0;background:#111e;backdrop-filter:blur(12px);z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:21px;font-weight:850;letter-spacing:-.7px}.brand b{color:var(--red)}
+nav{display:flex;gap:25px;color:#ccc;font-size:14px}nav a:hover{color:white}
+.hero{padding:112px 0 105px;background:radial-gradient(ellipse at 78% 22%,#57251f 0,transparent 38%),linear-gradient(135deg,#191919,#111 70%)}
+.eyebrow{font-size:12px;letter-spacing:2.5px;color:#e17c70;font-weight:750}
+h1{font-size:clamp(48px,8vw,84px);line-height:1.08;letter-spacing:-3px;margin:18px 0 22px}h1 span{color:var(--red)}
+.lead{font-size:18px;color:#ccc;max-width:660px;margin:0}
+.hero-tag{display:inline-flex;align-items:center;gap:10px;margin-top:32px;padding:9px 14px;border:1px solid #65372f;border-radius:7px;color:#ddd;font-size:13px}
+.mark{width:17px;height:17px;background:var(--red);display:inline-block;border-radius:3px;box-shadow:5px 5px 0 #7c3028}
+section{padding:82px 0;border-bottom:1px solid var(--line)}.kicker{font-size:12px;color:var(--red);font-weight:800;letter-spacing:2px}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.25;letter-spacing:-1px;margin:10px 0 18px}
+.intro{max-width:760px;color:#c4c4c4;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:25px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
+.editions{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px}
+.edition{padding:26px;border-radius:12px;background:linear-gradient(145deg,#202020,#171717);border:1px solid #383838}
+.edition .type{font-size:12px;color:#e17c70;letter-spacing:1.5px;font-weight:800}.edition h3{font-size:23px;margin:8px 0}.edition p{color:var(--muted);font-size:14px;margin:0}
+.status{display:inline-block;border:1px solid #574039;color:#e5a197;border-radius:20px;padding:3px 10px;font-size:12px;margin-top:18px}
+footer{padding:30px 0;color:#888;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:700px){header{height:auto;min-height:66px}.nav{align-items:flex-start;flex-direction:column;padding:12px 0}nav{gap:16px;flex-wrap:wrap;font-size:13px}.hero{padding:80px 0 76px}.grid,.editions{grid-template-columns:1fr}section{padding:62px 0}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top">block <b>OS</b></a>
+<nav aria-label="メインナビゲーション"><a href="#about">概要</a><a href="#features">特徴</a><a href="#editions">エディション</a><a href="#development">開発について</a></nav>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="eyebrow">AN OS PROJECT</div>
+<h1>使いやすさを、<br><span>もっと自由に。</span></h1>
+<p class="lead">block OSは、毎日の操作をわかりやすく、快適にすることを目指して開発しているOSプロジェクトです。自分たちの考える「使いやすさ」を、ひとつずつ形にしていきます。</p>
+<div class="hero-tag"><i class="mark"></i> block OS — Project Home</div>
+</div></div>
+
+<section id="about"><div class="wrap">
+<div class="kicker">ABOUT</div><h2>block OSとは</h2>
+<p class="intro">block OSは、シンプルな操作性と親しみやすいデザインを大切にするOSプロジェクトです。日常的に使う機能をひとつの環境にまとめ、直感的に扱えることを目標にしています。使う人の視点で考え、試し、改善しながら開発を進めています。</p>
+</div></section>
+
+<section id="features"><div class="wrap">
+<div class="kicker">FEATURES</div><h2>大切にしていること</h2>
+<div class="grid">
+<article class="card"><h3>わかりやすい操作</h3><p>初めて触れる人にも伝わる、迷いにくい画面と操作を目指します。</p></article>
+<article class="card"><h3>統一されたデザイン</h3><p>アプリや機能ごとの見た目を整え、ひとつの環境としての一体感を大切にします。</p></article>
+<article class="card"><h3>機能を広げられる設計</h3><p>必要な機能を少しずつ追加し、使い方に合わせて成長できる環境を目指します。</p></article>
+<article class="card"><h3>継続的な改善</h3><p>実際に使って気づいたことをもとに、細かな部分まで改善していきます。</p></article>
+</div>
+</div></section>
+
+<section id="editions"><div class="wrap">
+<div class="kicker">EDITIONS</div><h2>展開するエディション</h2>
+<p class="intro">block OSでは、異なる環境や使い方に合わせたエディションを開発しています。</p>
+<div class="editions">
+<article class="edition"><div class="type">DESKTOP</div><h3>block OS Desktop</h3><p>パソコンでの利用を想定したデスクトップ向けエディション。アプリや各種機能をまとめたPC環境を目指しています。</p><span class="status">開発中</span></article>
+<article class="edition"><div class="type">WEB</div><h3>block OS Web</h3><p>ブラウザー上で動作するWebベースのエディション。インストールの手間を抑え、さまざまな端末から使える環境を目指しています。</p><span class="status">開発中</span></article>
+</div>
+</div></section>
+
+<section id="development"><div class="wrap">
+<div class="kicker">DEVELOPMENT</div><h2>少しずつ、確かな形に。</h2>
+<p class="intro">block OSは現在も開発・改良を続けています。機能や仕様は開発の進行に合わせて変更される場合があります。このページでは、プロジェクトの考え方や全体像を紹介しています。</p>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© block OS Project</span><span>シンプルさと使いやすさを目指して。</span></div></footer>
+</body>
+</html>
