@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mamiya9089.github.io/block-os-home/sitemap.xml
